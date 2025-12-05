@@ -2,6 +2,7 @@
 
 Aplicación de películas desarrollada con **Expo** y **React Native**, enfocada en modularidad, documentación clara y buenas prácticas.
 Este proyecto forma parte de mi portfolio y refleja mi filosofía de construir soluciones trazables, mantenibles y fáciles de enseñar.
+La misma utiliza el api de [themoviedb.org](https://themoviedb.org), dónde la documentación de cómo utilizarla se encuentra en [developer.themoviedb.org/docs/getting-started](https://developer.themoviedb.org/docs/getting-started)
 
 ## 🚀 Características principales
 
@@ -27,8 +28,9 @@ Este proyecto forma parte de mi portfolio y refleja mi filosofía de construir s
 - **react-native-reanimated-carousel**
 
 ## 📸 Capturas de pantalla
-| Home | Detalle | Detalle (actores) |
-|----------|----------|----------|
+
+| Home                                                          | Detalle                                                            | Detalle (actores)                                                  |
+| ------------------------------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------ |
 | ![Movie App home](assets/images/readme/Screenshot_home-400.png) | ![Movie App home](assets/images/readme/Screenshot_detail_01-400.png) | ![Movie App home](assets/images/readme/Screenshot_detail_02-400.png) |
 
 ## ⚙️ Instalación y ejecución
@@ -49,7 +51,8 @@ Este proyecto forma parte de mi portfolio y refleja mi filosofía de construir s
    npx expo start
    ```
 
-## ⚠️ Nota  
+## ⚠️ Nota
+
 Para crear **.env** utilizar **.env.template**, en el cual están las variables de entorno y su descripción para ser reemplazadas.
 
 ## 👨‍💻 Autor
